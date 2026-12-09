@@ -1,0 +1,7 @@
+{
+  "name": "Fresco Fresh Pizza",
+  "description": "Premium restaurant website demo for Fresco Fresh Pizza with online menu, deals, cart, WhatsApp ordering, and prayer timings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
